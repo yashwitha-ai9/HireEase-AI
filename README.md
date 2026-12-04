@@ -73,6 +73,11 @@ The application uses a modular architecture:
 
 \- `assets/` – Application assets.
 
+## Demo Video
+
+Watch the project demonstration:
+
+[▶ Watch HireEase AI Demo](demo/HireEase-AI-%20videoDemo.mp4)
 
 
 \## Installation and Setup
